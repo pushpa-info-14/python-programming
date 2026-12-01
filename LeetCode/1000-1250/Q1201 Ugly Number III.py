@@ -6,7 +6,7 @@ class Solution:
         ab = lcm(a, b)
         ac = lcm(a, c)
         bc = lcm(b, c)
-        abc = lcm(a, lcm(b, c))
+        abc = lcm(a, b, c)
         low, high = 1, 2 * 10 ** 9 + 1
         while low <= high:
             mid = (low + high) // 2
