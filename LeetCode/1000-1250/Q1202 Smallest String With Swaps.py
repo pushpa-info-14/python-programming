@@ -40,9 +40,9 @@ class Solution:
 
 
 s = Solution()
-# print(s.smallestStringWithSwaps(s="dcab", pairs=[[0, 3], [1, 2]]))
-# print(s.smallestStringWithSwaps(s="dcab", pairs=[[0, 3], [1, 2], [0, 2]]))
-# print(s.smallestStringWithSwaps(s="cba", pairs=[[0, 1], [1, 2]]))
+print(s.smallestStringWithSwaps(s="dcab", pairs=[[0, 3], [1, 2]]))
+print(s.smallestStringWithSwaps(s="dcab", pairs=[[0, 3], [1, 2], [0, 2]]))
+print(s.smallestStringWithSwaps(s="cba", pairs=[[0, 1], [1, 2]]))
 print(s.smallestStringWithSwaps(s="xwwbesrhlaoucciymqe",
                                 pairs=[[12, 5], [17, 8], [0, 8], [8, 13], [16, 10], [4, 15], [11, 12], [2, 11], [14, 7],
                                        [13, 18], [1, 10], [4, 8], [2, 17], [8, 1], [15, 13], [16, 12], [16, 18],
