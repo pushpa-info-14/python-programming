@@ -1,4 +1,4 @@
-import collections
+from collections import defaultdict, deque
 
 
 class Solution:
@@ -11,9 +11,9 @@ class Solution:
                 group_id += 1
 
         # 2. Initialize graphs and degrees
-        item_graph = collections.defaultdict(list)
+        item_graph = defaultdict(list)
         item_degree = [0] * n
-        group_graph = collections.defaultdict(list)
+        group_graph = defaultdict(list)
         group_degree = [0] * group_id
 
         # 3. Build graphs and degrees
@@ -28,7 +28,7 @@ class Solution:
         # 4. Helper for Topo Sort
         def topo_sort(graph, degree):
             res = []
-            queue = collections.deque([node for node in range(len(degree)) if degree[node] == 0])
+            queue = deque([node for node in range(len(degree)) if degree[node] == 0])
             while queue:
                 curr = queue.popleft()
                 res.append(curr)
@@ -44,7 +44,7 @@ class Solution:
         if not item_order or not group_order: return []
 
         # 6. Group items and build final answer
-        ordered_groups = collections.defaultdict(list)
+        ordered_groups = defaultdict(list)
         for item in item_order:
             ordered_groups[group[item]].append(item)
 
